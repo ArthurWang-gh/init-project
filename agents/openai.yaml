@@ -1,0 +1,3 @@
+interface:
+  display_name: "Init Project"
+  short_description: "Initialize any project directory with standardized structure, agents.md, and auto-classified raw materials"
